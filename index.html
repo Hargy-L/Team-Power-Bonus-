@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEAM POWER BONUS - ตุลาคม 2568</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Kanit:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kanit', 'Inter', sans-serif;
+            background-color: #F0F4F8;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #2E294E, #1B998B);
+        }
+        .stat-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="min-h-screen w-full">
+
+        <header class="gradient-bg text-white text-center p-8 md:p-12 shadow-lg">
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight">TEAM POWER BONUS</h1>
+            <p class="text-xl md:text-2xl mt-4 font-normal">ภารกิจพิเศษประจำเดือน: ตุลาคม 2568</p>
+        </header>
+
+        <main class="container mx-auto p-4 md:p-8">
+
+            <section id="vision" class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">ภาพใหญ่: ความสำเร็จของทีม = รางวัลของคุณ</h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-600">
+                    โปรแกรมนี้มีเป้าหมายเดียว คือการผลักดันให้เราสำเร็จไปพร้อมกัน ทุกยอดขายมีความหมาย และทุกคนคือส่วนสำคัญของภารกิจนี้! รางวัลใหญ่รอคุณอยู่...ถ้าเราร่วมมือกัน!
+                </p>
+            </section>
+
+            <section id="missions" class="mb-12">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">3 ภารกิจสู่รางวัลกองกลาง</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center border-t-4 border-[#F46036] transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-5xl mb-4">🔑</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">ภารกิจที่ 1: ปลดล็อกรางวัลทีม</h3>
+                        <p class="text-gray-600 mb-4">ยอดขาย <strong class="text-[#F46036]">"รวมทั้งทีม"</strong> ต้องถึง</p>
+                        <div class="text-4xl font-extrabold text-[#F46036] mb-4">120,000 เล่ม</div>
+                        <p class="bg-red-100 text-red-700 font-bold p-2 rounded-lg text-sm">หากทีมไม่ถึงเป้าหมายนี้ จะไม่มีโบนัสเกิดขึ้น!</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center border-t-4 border-[#1B998B] transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-5xl mb-4">🎯</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">ภารกิจที่ 2: คว้าสิทธิ์ส่วนตัว</h3>
+                        <p class="text-gray-600 mb-4">ทำยอดขาย <strong class="text-[#1B998B]">"ส่วนตัว"</strong> ให้ถึง</p>
+                        <div class="text-4xl font-extrabold text-[#1B998B] mb-4">3,000 เล่ม</div>
+                        <p class="bg-green-100 text-green-700 font-bold p-2 rounded-lg text-sm">เพื่อรับสิทธิ์แบ่งส่วนจากรางวัลกองกลาง!</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center border-t-4 border-[#FF9F1C] transform hover:scale-105 transition-transform duration-300">
+                        <div class="text-5xl mb-4">🚀</div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">ภารกิจที่ 3: ทะยานสู่ Super Bonus!</h3>
+                        <p class="text-gray-600 mb-4">ถ้ายอดขาย <strong class="text-[#FF9F1C]">"รวมทั้งทีม"</strong> พุ่งถึง</p>
+                        <div class="text-4xl font-extrabold text-[#FF9F1C] mb-4">150,000 เล่ม</div>
+                        <p class="bg-yellow-100 text-yellow-700 font-bold p-2 rounded-lg text-sm">Pool จะอัปเกรดเป็น 50,000 บาททันที!</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="calculation" class="bg-white rounded-xl shadow-lg p-6 md:p-8 mb-12">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-2">วิธีการคำนวณรางวัล</h2>
+                <p class="text-center text-gray-600 mb-4">ยิ่งขายมาก ยิ่งได้ส่วนแบ่งมาก! รางวัลของคุณคำนวณตามสัดส่วนยอดขายเทียบกับยอดรวมของผู้ผ่านเกณฑ์ทั้งหมด</p>
+                <div class="text-center bg-gray-100 p-4 rounded-lg mb-6">
+                    <p class="font-mono text-lg text-gray-700">(ยอดขายของคุณ / ยอดขายรวมของฝ่ายขายทุกคน) x เงินรางวัลกองกลาง</p>
+                </div>
+                <h3 class="text-xl font-bold text-center text-gray-800 mb-4">ตัวอย่าง: ผลตอบแทนที่เพิ่มขึ้นเมื่อทีมปลดล็อก Super Bonus</h3>
+                <p class="text-center text-gray-600 mb-6">ตารางนี้แสดงให้เห็นว่ารางวัลของแต่ละคนจะเพิ่มขึ้นอย่างก้าวกระโดด เมื่อทีมช่วยกันทำภารกิจ Super Bonus สำเร็จ โดยสมมติว่ายอดรวมของผู้ผ่านเกณฑ์คือ 120,000 เล่ม</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full max-w-2xl mx-auto text-center border-collapse">
+                        <thead>
+                            <tr class="bg-gray-200">
+                                <th class="p-3 font-bold text-gray-700 border border-gray-300">พนักงาน</th>
+                                <th class="p-3 font-bold text-gray-700 border border-gray-300">ยอดขายส่วนตัว</th>
+                                <th class="p-3 font-bold text-gray-700 border border-gray-300">ผลตอบแทน (Pool 30,000 บ.)</th>
+                                <th class="p-3 font-bold text-yellow-700 bg-yellow-100 border border-gray-300">ผลตอบแทน (Super Bonus 50,000 บ.)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3 border border-gray-300 font-medium">นาย A</td>
+                                <td class="p-3 border border-gray-300">8,000 เล่ม</td>
+                                <td class="p-3 border border-gray-300">2,000 บาท</td>
+                                <td class="p-3 border border-gray-300 font-bold text-lg text-yellow-700">3,333 บาท</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3 border border-gray-300 font-medium">นางสาว B</td>
+                                <td class="p-3 border border-gray-300">10,000 เล่ม</td>
+                                <td class="p-3 border border-gray-300">2,500 บาท</td>
+                                <td class="p-3 border border-gray-300 font-bold text-lg text-yellow-700">4,167 บาท</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3 border border-gray-300 font-medium">นาย C</td>
+                                <td class="p-3 border border-gray-300">6,000 เล่ม</td>
+                                <td class="p-3 border border-gray-300">1,500 บาท</td>
+                                <td class="p-3 border border-gray-300 font-bold text-lg text-yellow-700">2,500 บาท</td>
+                            </tr>
+                            <tr class="hover:bg-gray-50">
+                                <td class="p-3 border border-gray-300 font-medium">นาย D</td>
+                                <td class="p-3 border border-gray-300">4,500 เล่ม</td>
+                                <td class="p-3 border border-gray-300">1,125 บาท</td>
+                                <td class="p-3 border border-gray-300 font-bold text-lg text-yellow-700">1,875 บาท</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                             <tr class="bg-gray-50">
+                                <td colspan="4" class="p-3 text-sm text-gray-600 text-left italic">
+                                    <strong>หมายเหตุ:</strong> ยอดรวมของผู้ผ่านเกณฑ์ทั้งหมดในตัวอย่างนี้คือ 120,000 เล่ม รางวัลที่เหลือจะถูกแบ่งให้กับผู้ผ่านเกณฑ์คนอื่นๆ ในทีมตามสัดส่วนยอดขาย
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </section>
+            
+            <section id="scenarios" class="mb-12">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-8">จะเกิดอะไรขึ้น?: ตัวอย่างสถานการณ์</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-red-50 border border-red-200 rounded-xl shadow-md p-6 text-center">
+                        <h3 class="text-xl font-bold text-red-800 mb-2">ทีมล้มเหลว 📉</h3>
+                        <p class="text-red-600 mb-4">ยอดขายทีม: 115,000 เล่ม</p>
+                        <div class="bg-red-600 text-white font-extrabold text-2xl p-4 rounded-lg">
+                            โบนัส = 0 บาท
+                        </div>
+                         <p class="text-red-600 mt-4 text-sm">แม้คุณจะขายได้ 10,000 เล่ม ก็จะไม่มีโบนัสเกิดขึ้น</p>
+                    </div>
+                    <div class="bg-green-50 border border-green-200 rounded-xl shadow-md p-6 text-center">
+                        <h3 class="text-xl font-bold text-green-800 mb-2">ทีมสำเร็จ 🏆</h3>
+                        <p class="text-green-600 mb-4">ยอดขายทีม: 125,000 เล่ม</p>
+                        <div class="bg-green-600 text-white font-extrabold text-2xl p-4 rounded-lg">
+                            ปลดล็อก Pool 30,000 บ.
+                        </div>
+                        <p class="text-green-600 mt-4 text-sm">ผู้ที่ขายเกิน 3,000 เล่ม จะได้รับส่วนแบ่ง</p>
+                    </div>
+                     <div class="bg-yellow-50 border border-yellow-200 rounded-xl shadow-md p-6 text-center">
+                        <h3 class="text-xl font-bold text-yellow-800 mb-2">ทีมสำเร็จขั้นสุด! ✨</h3>
+                        <p class="text-yellow-600 mb-4">ยอดขายทีม: 160,000 เล่ม</p>
+                        <div class="bg-yellow-500 text-white font-extrabold text-2xl p-4 rounded-lg">
+                            อัปเกรด Pool เป็น 50,000 บ.
+                        </div>
+                        <p class="text-yellow-600 mt-4 text-sm">ผู้มีสิทธิ์ได้รับส่วนแบ่งรางวัลที่สูงขึ้นมาก!</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="keys" class="gradient-bg text-white rounded-xl shadow-lg p-8">
+                <h2 class="text-3xl font-bold text-center mb-8">🗝️ กุญแจสู่ชัยชนะของพวกเรา</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="stat-card p-4 rounded-lg">
+                        <h3 class="text-xl font-bold mb-2">1. ทุกคนคือจิ๊กซอว์</h3>
+                        <p class="opacity-80">ช่วยกันทำยอดขายเพื่อไปให้ถึงเป้าหมายแรก 120,000 เล่ม</p>
+                    </div>
+                    <div class="stat-card p-4 rounded-lg">
+                        <h3 class="text-xl font-bold mb-2">2. พิชิตเป้าหมายตัวเอง</h3>
+                        <p class="opacity-80">โฟกัสการทำยอด 3,000 เล่ม ของตัวเองให้สำเร็จ</p>
+                    </div>
+                     <div class="stat-card p-4 rounded-lg">
+                        <h3 class="text-xl font-bold mb-2">3. ช่วยเหลือกันและกัน</h3>
+                        <p class="opacity-80">เมื่อทำเป้าตัวเองได้แล้ว ช่วยเหลือเพื่อน เพื่อไปให้ถึง 150,000 เล่ม!</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center p-6 text-gray-500 text-sm">
+            <p>&copy; 2568 | TEAM POWER BONUS Program</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
